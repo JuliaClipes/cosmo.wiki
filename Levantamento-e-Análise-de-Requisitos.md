@@ -7,3 +7,4 @@ Análise dos seguintes sites:
 
 “We Mystic” (disponível em: http://www.wemystic.com.br/) 
 
+https://github.com/JuliaClipes/cosmo/blob/master/Levantamento_Requisitos.odt

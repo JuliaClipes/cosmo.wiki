@@ -1,1 +1,1 @@
-![](file:///C:/Users/IFSUL_LAB/Desktop/ArQuIvOs_JuL14/DAW%202/cronograma.png)
+![](https://github.com/JuliaClipes/cosmo/blob/master/cronograma.png)

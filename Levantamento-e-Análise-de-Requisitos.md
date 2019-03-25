@@ -6,3 +6,4 @@ Análise dos seguintes sites:
 “Personare” (disponível em: https://www.personare.com.br/)
 
 “We Mystic” (disponível em: http://www.wemystic.com.br/) 
+

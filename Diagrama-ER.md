@@ -1,1 +1,1 @@
-.
+![](https://github.com/JuliaClipes/cosmo/blob/master/diagrama_er.png).

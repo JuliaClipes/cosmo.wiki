@@ -1,1 +1,2 @@
+O Diagrama ER é o que ajuda a moldar o banco, sendo que cada tabela deve bater com as necessidades identificadas no Diagrama de Classes.
 ![](https://github.com/JuliaClipes/cosmo/blob/master/diagrama_er.png).

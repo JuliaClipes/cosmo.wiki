@@ -12,3 +12,5 @@ Dentro de cada uma terá os endereçamentos necessários, por exemplo, dentro da
 1 Página para editar, deletar e adicionar novas matérias;
 1 Página para a administração de Usuários
 1 Página para perfil
+
+Está sujeito a alterações durante o desenvolvimento.

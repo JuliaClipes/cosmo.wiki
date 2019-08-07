@@ -4,4 +4,4 @@ No primeiro diagrama é representado o caminho lógico feito pelo sistema, neces
 ![](https://github.com/JuliaClipes/cosmo/blob/master/img/diagrama_sequencia_1.png)
 
 No segundo diagrama é representado o caminho lógico feito pelo sistema, necessário para excluir o perfil de um Administrador:
-https://github.com/JuliaClipes/cosmo/blob/master/img/diagrama_sequencia_2.png
+![](https://github.com/JuliaClipes/cosmo/blob/master/img/diagrama_sequencia_2.png)
